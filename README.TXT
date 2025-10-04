@@ -28,3 +28,22 @@ The purpose of this project is to demonstrate and study library classes, such
 as ArrayList, HashMap, HashSet, and Random.
 
 This project is only a first, rudimentary step towards the full solution.
+
+24. -A HashMap is a data structure in Java that implements the Map interface
+    -Its main purpose is to store associations between objects in the form of key-value pairs
+    -You use a HashMap by putting a unique key into the map and associating it with a specific value
+    
+25. - put, key and get methods for example.
+    - Yes i think that the same type could be used for both parameters
+    
+26. by calling a method that returns the map's current size
+
+28. the new value replaces the old value associated with that key 
+
+29. both entries are stored in the map
+
+30.    
+
+31. it returns null.
+
+32. by accessing the set of keys with the keySet method and then iterating over that collection.
